@@ -1,0 +1,10 @@
+.App {
+  text-align: center;
+  background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+  min-height: 100vh;
+}
+
+.App-link {
+  color: #ba68c8;
+}
+
